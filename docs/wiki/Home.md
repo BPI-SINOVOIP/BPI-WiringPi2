@@ -8,6 +8,7 @@ BPI-WiringPi2 provides WiringPi-compatible C APIs and the `gpio` command for Ban
 - Check a board: [Board Support Matrix](Board-Support-Matrix)
 - Browse every reviewed product: [Complete Board Catalog](Complete-Board-Catalog)
 - K3 Pico-ITX safe FPC subset: [K3 Pico-ITX GPIO](K3-Pico-ITX)
+- BPI-CM9 on the CM7 carrier: [BPI-CM9 GPIO](BPI-CM9)
 - Understand pin numbers: [Numbering and Detection](Numbering-and-Detection)
 - Add a board: [Porting a New Board](Porting-a-New-Board)
 - Validate hardware: [Hardware Validation](Hardware-Validation)

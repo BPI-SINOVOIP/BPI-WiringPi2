@@ -334,6 +334,7 @@ const char piModelNamesShort[PI_MODELS_MAX][11] =
   [BPI_MODEL_CM4IO] = "--CM4IO--",
   [BPI_MODEL_M5] = "---M5----",
   [BPI_MODEL_M2PRO] = "--M2Pro--",
+  [BPI_MODEL_CM9] = "---CM9---",
   [BPI_MODEL_F3] = "---F3----",
   [BPI_MODEL_AI2N] = "--AI2N---",
   [BPI_MODEL_W2] = "---W2----",
